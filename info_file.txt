@@ -1,0 +1,64 @@
+Java JDK 17+
+Check:
+
+java -version
+
+
+If missing, install OpenJDK 17 (Adoptium/Temurin) or newer.
+
+Maven (optional) — the generated project includes the Maven wrapper so you can run without installing Maven. Check if you want:
+
+mvn -v
+
+
+Visual Studio Code — you have it. Recommended extensions:
+
+Extension Pack for Java (by Microsoft)
+
+(optional) Spring Boot Extension Pack
+
+Terminal (integrated VS Code terminal is fine).
+
+Step A — Create the project (two options)
+Option 1 — Easiest (use Start.Spring.io in browser)
+
+Open https://start.spring.io
+
+Project: Maven, Language: Java, Spring Boot: 3.x (default)
+
+Group: com.example
+Artifact: contactbook
+
+Dependencies: Spring Web, Spring Data JPA, H2 Database
+
+Click Generate → unzip the downloaded contactbook.zip.
+
+Open the unzipped folder in VS Code.
+
+------------------------------------------------------------------
+
+FINAL STEPS TO RUN
+Step 1: Clean the Project
+bash./mvnw clean
+Step 2: Compile
+bash./mvnw compile
+Step 3: Run the Application
+bash./mvnw spring-boot:run
+```
+### **Step 4: Open Browser**
+```
+http://localhost:8080
+
+
+H2 DATABASE CONSOLE
+To view your database:
+
+Open: http://localhost:8080/h2-console
+JDBC URL: jdbc:h2:file:./data/contactdb
+Username: sa
+Password: (leave empty)
+Click Connect
+Run: SELECT * FROM CONTACTS;
+
+
+
